@@ -244,6 +244,12 @@ body {
   color: #d98a8a;
 }
 
+.pill-available {
+  background: rgba(55, 130, 85, 0.18);
+  border-color: rgba(75, 160, 105, 0.4);
+  color: #8fc9a3;
+}
+
 .book-blurb { margin: 0 0 12px; color: rgba(233,233,245,0.85); font-size: 14px; line-height: 1.35; min-height: 56px; }
 
 .rating-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
